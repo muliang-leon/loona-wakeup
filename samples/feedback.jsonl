@@ -1,0 +1,135 @@
+{"ts": 1776941193.4138176, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.1014516353607178}
+{"ts": 1776941202.7202425, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 2.090130090713501}
+{"ts": 1776941214.5857637, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 11.512524127960205}
+{"ts": 1776941226.573044, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 0.48531413078308105}
+{"ts": 1776941249.578073, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 0.6038734912872314}
+{"ts": 1776941280.0782766, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 24.894180059432983}
+{"ts": 1776941332.8029766, "label": "should_wake", "fired": false, "cls": "FN", "since_wake_s": 4.542173624038696}
+{"ts": 1776941335.0209746, "label": "should_wake", "fired": false, "cls": "FN", "since_wake_s": 6.76017165184021}
+{"ts": 1776941354.2106614, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.9057872295379639}
+{"ts": 1776942808.8094687, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null}
+{"ts": 1776942812.2705894, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null}
+{"ts": 1776942816.7900586, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null}
+{"ts": 1776942818.847747, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null}
+{"ts": 1776942823.4193726, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null}
+{"ts": 1776942824.038524, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null}
+{"ts": 1776942826.6533036, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null}
+{"ts": 1776942831.3214238, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.3474352359771729}
+{"ts": 1776942846.6897957, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 10.88372540473938}
+{"ts": 1776942852.1035888, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.4273021221160889}
+{"ts": 1776942858.4045436, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.4769744873046875}
+{"ts": 1776942879.5769584, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 14.073393106460571}
+{"ts": 1776942890.6291385, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null}
+{"ts": 1776942898.8860178, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null}
+{"ts": 1776942904.5948334, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null}
+{"ts": 1776942912.2324884, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 0.33179688453674316}
+{"ts": 1776944022.5568588, "label": "should_not_wake", "fired": true, "cls": "FP", "since_wake_s": 1.8408796787261963, "saved_to": "negative_fp/fp_realtime_20260423_193342.wav"}
+{"ts": 1776944024.8741791, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 4.158200025558472, "saved_to": "negative_in_view/tn_realtime_20260423_193344.wav"}
+{"ts": 1776944026.2772877, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260423_193346.wav"}
+{"ts": 1776944033.3864012, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 12.670422077178955, "saved_to": "negative_in_view/tn_realtime_20260423_193353.wav"}
+{"ts": 1776944037.3157115, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 16.599732398986816, "saved_to": "negative_in_view/tn_realtime_20260423_193357.wav"}
+{"ts": 1776944044.5522852, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 23.83630609512329, "saved_to": "negative_in_view/tn_realtime_20260423_193404.wav"}
+{"ts": 1776944056.2508178, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 35.53483867645264, "saved_to": "negative_in_view/tn_realtime_20260423_193416.wav"}
+{"ts": 1776944061.0840528, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 40.36807370185852, "saved_to": "negative_in_view/tn_realtime_20260423_193421.wav"}
+{"ts": 1776944069.9105191, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 8.574481010437012, "saved_to": "negative_in_view/tn_realtime_20260423_193429.wav"}
+{"ts": 1776944077.7816308, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.6260712146759033, "saved_to": "positive/realtime_20260423_193437.wav"}
+{"ts": 1776944097.2746298, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 19.183998823165894, "saved_to": "negative_in_view/tn_realtime_20260423_193457.wav"}
+{"ts": 1776994616.6474288, "label": "should_wake", "fired": false, "cls": "FN", "since_wake_s": null, "saved_to": null}
+{"ts": 1776994629.7653205, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": null, "saved_to": "negative_in_view/tn_realtime_20260424_093709.wav"}
+{"ts": 1776994638.840087, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": null, "saved_to": "negative_in_view/tn_realtime_20260424_093718.wav"}
+{"ts": 1776994646.604154, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.8289589881896973, "saved_to": "positive/realtime_20260424_093726.wav"}
+{"ts": 1776994657.4624925, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.4123497009277344, "saved_to": "positive/realtime_20260424_093737.wav"}
+{"ts": 1776994665.73145, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.52130126953125, "saved_to": "positive/realtime_20260424_093745.wav"}
+{"ts": 1776994673.5712147, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 9.361065864562988, "saved_to": "negative_in_view/tn_realtime_20260424_093753.wav"}
+{"ts": 1776994924.8748708, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_094204.wav"}
+{"ts": 1776995662.8566723, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_095422.wav"}
+{"ts": 1776995664.7930617, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_095424.wav"}
+{"ts": 1776995691.2853348, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 14.433572053909302, "saved_to": "negative_in_view/tn_realtime_20260424_095451.wav"}
+{"ts": 1776995695.8289855, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 18.977222681045532, "saved_to": "negative_in_view/tn_realtime_20260424_095455.wav"}
+{"ts": 1776995704.3761055, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_095504.wav"}
+{"ts": 1776995707.715377, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_095507.wav"}
+{"ts": 1776996349.627643, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_100549.wav"}
+{"ts": 1776996353.4138076, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 7.172347068786621, "saved_to": "negative_in_view/tn_realtime_20260424_100553.wav"}
+{"ts": 1776996359.2741082, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 13.032647609710693, "saved_to": "negative_in_view/tn_realtime_20260424_100559.wav"}
+{"ts": 1776996363.2514343, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 17.009973764419556, "saved_to": "negative_in_view/tn_realtime_20260424_100603.wav"}
+{"ts": 1776996366.1747851, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_100606.wav"}
+{"ts": 1776996371.5969768, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 7.796575546264648, "saved_to": "negative_in_view/tn_realtime_20260424_100611.wav"}
+{"ts": 1776996380.6134706, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 16.813069343566895, "saved_to": "negative_in_view/tn_realtime_20260424_100620.wav"}
+{"ts": 1776996468.0734353, "label": "should_wake", "fired": false, "cls": "FN", "since_wake_s": 3.3104844093322754, "saved_to": "positive/missed_realtime_20260424_100748.wav"}
+{"ts": 1776996473.8608122, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.8434655666351318, "saved_to": "positive/realtime_20260424_100753.wav"}
+{"ts": 1776996479.16069, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.5037930011749268, "saved_to": "positive/realtime_20260424_100759.wav"}
+{"ts": 1776996501.7703831, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_100821.wav"}
+{"ts": 1776996505.1573486, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_100825.wav"}
+{"ts": 1776996978.4699178, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": null, "saved_to": "negative_in_view/tn_realtime_20260424_101618.wav"}
+{"ts": 1776996984.6624324, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.139857292175293, "saved_to": "positive/realtime_20260424_101624.wav"}
+{"ts": 1776996990.3686237, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.7507059574127197, "saved_to": "positive/realtime_20260424_101630.wav"}
+{"ts": 1776996994.8699334, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.8000078201293945, "saved_to": "positive/realtime_20260424_101634.wav"}
+{"ts": 1776996999.6875834, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_101639.wav"}
+{"ts": 1776997008.426437, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 12.138938903808594, "saved_to": "negative_in_view/tn_realtime_20260424_101648.wav"}
+{"ts": 1776997014.6374686, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 2.693751096725464, "saved_to": "positive/realtime_20260424_101654.wav"}
+{"ts": 1776997026.2045338, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 2.410548210144043, "saved_to": "positive/realtime_20260424_101706.wav"}
+{"ts": 1776997042.271536, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 2.5362563133239746, "saved_to": "positive/realtime_20260424_101722.wav"}
+{"ts": 1776997064.9075725, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 22.00050663948059, "saved_to": "negative_in_view/tn_realtime_20260424_101744.wav"}
+{"ts": 1776997078.3681211, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 11.531852006912231, "saved_to": "negative_in_view/tn_realtime_20260424_101758.wav"}
+{"ts": 1776997082.6903183, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 2.3540797233581543, "saved_to": "positive/realtime_20260424_101802.wav"}
+{"ts": 1776997119.7406597, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 27.98237133026123, "saved_to": "negative_in_view/tn_realtime_20260424_101839.wav"}
+{"ts": 1776997133.1035707, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 0.4429965019226074, "saved_to": "positive/realtime_20260424_101853.wav"}
+{"ts": 1776997490.2293131, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": null, "saved_to": "negative_in_view/tn_realtime_20260424_102450.wav"}
+{"ts": 1776997499.4015217, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": null, "saved_to": "negative_in_view/tn_realtime_20260424_102459.wav"}
+{"ts": 1776997504.2796874, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": null, "saved_to": "negative_in_view/tn_realtime_20260424_102504.wav"}
+{"ts": 1776997508.6087117, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": null, "saved_to": "negative_in_view/tn_realtime_20260424_102508.wav"}
+{"ts": 1776997512.8901062, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": null, "saved_to": "negative_in_view/tn_realtime_20260424_102512.wav"}
+{"ts": 1776997516.5105655, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": null, "saved_to": "negative_in_view/tn_realtime_20260424_102516.wav"}
+{"ts": 1776997743.7847846, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": null, "saved_to": "negative_in_view/tn_realtime_20260424_102903.wav"}
+{"ts": 1776997751.814808, "label": "should_not_wake", "fired": true, "cls": "FP", "since_wake_s": 0.17996716499328613, "saved_to": "negative_fp/fp_realtime_20260424_102911.wav"}
+{"ts": 1776997764.9795895, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 2.016129970550537, "saved_to": "positive/realtime_20260424_102924.wav"}
+{"ts": 1776997778.1446261, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 2.0414369106292725, "saved_to": "positive/realtime_20260424_102938.wav"}
+{"ts": 1776997789.1967056, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 13.09351634979248, "saved_to": "negative_in_view/tn_realtime_20260424_102949.wav"}
+{"ts": 1776997795.6974392, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 19.594249963760376, "saved_to": "negative_in_view/tn_realtime_20260424_102955.wav"}
+{"ts": 1776997802.2411654, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 26.13797616958618, "saved_to": "negative_in_view/tn_realtime_20260424_103002.wav"}
+{"ts": 1776997810.0639646, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_103009.wav"}
+{"ts": 1776997821.2292113, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 2.013427972793579, "saved_to": "positive/realtime_20260424_103021.wav"}
+{"ts": 1776997830.8619857, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.6031737327575684, "saved_to": "positive/realtime_20260424_103030.wav"}
+{"ts": 1776997855.2667575, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.6406159400939941, "saved_to": "positive/realtime_20260424_103055.wav"}
+{"ts": 1776997859.3388946, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 5.712753057479858, "saved_to": "negative_in_view/tn_realtime_20260424_103059.wav"}
+{"ts": 1776997865.3914833, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 11.765341758728027, "saved_to": "negative_in_view/tn_realtime_20260424_103105.wav"}
+{"ts": 1776997878.9494655, "label": "should_wake", "fired": false, "cls": "FN", "since_wake_s": 3.9889161586761475, "saved_to": "positive/missed_realtime_20260424_103118.wav"}
+{"ts": 1776997889.3543541, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 14.393804788589478, "saved_to": "negative_in_view/tn_realtime_20260424_103129.wav"}
+{"ts": 1776999562.1033206, "label": "should_wake", "fired": false, "cls": "FN", "since_wake_s": 3.3962085247039795, "saved_to": "positive/missed_realtime_20260424_105922.wav"}
+{"ts": 1776999576.9037228, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_105936.wav"}
+{"ts": 1776999590.0678043, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_105950.wav"}
+{"ts": 1776999604.5919402, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_110004.wav"}
+{"ts": 1776999623.793521, "label": "should_wake", "fired": false, "cls": "FN", "since_wake_s": 4.004134893417358, "saved_to": "positive/missed_realtime_20260424_110023.wav"}
+{"ts": 1776999635.438076, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 15.648689985275269, "saved_to": "negative_in_view/tn_realtime_20260424_110035.wav"}
+{"ts": 1776999655.6627088, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 11.845824718475342, "saved_to": "negative_in_view/tn_realtime_20260424_110055.wav"}
+{"ts": 1776999664.7163596, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 20.899475574493408, "saved_to": "negative_in_view/tn_realtime_20260424_110104.wav"}
+{"ts": 1776999705.7705734, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 12.211836814880371, "saved_to": "negative_in_view/tn_realtime_20260424_110145.wav"}
+{"ts": 1777000306.548476, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_111146.wav"}
+{"ts": 1777000316.550514, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_111156.wav"}
+{"ts": 1777000319.750495, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_111159.wav"}
+{"ts": 1777000328.535035, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_111208.wav"}
+{"ts": 1777000340.54678, "label": "should_not_wake", "fired": true, "cls": "FP", "since_wake_s": 0.1540055274963379, "saved_to": "negative_fp/fp_realtime_20260424_111220.wav"}
+{"ts": 1777000404.8631191, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_111324.wav"}
+{"ts": 1777000409.1235907, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_111329.wav"}
+{"ts": 1777000419.6331453, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_111339.wav"}
+{"ts": 1777000423.3028007, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_111343.wav"}
+{"ts": 1777000424.9384596, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_111344.wav"}
+{"ts": 1777000431.3435717, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_111351.wav"}
+{"ts": 1777012143.4499838, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_142903.wav"}
+{"ts": 1777012232.2444165, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_143032.wav"}
+{"ts": 1777013853.3508794, "label": "should_not_wake", "fired": true, "cls": "FP", "since_wake_s": 0.5200555324554443, "saved_to": "negative_fp/fp_realtime_20260424_145733.wav"}
+{"ts": 1777013877.5217574, "label": "should_not_wake", "fired": false, "cls": "TN", "since_wake_s": 18.651925802230835, "saved_to": "negative_in_view/tn_realtime_20260424_145757.wav"}
+{"ts": 1777013986.8588915, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_145946.wav"}
+{"ts": 1777013990.9125428, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_145950.wav"}
+{"ts": 1777014009.1130376, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 2.578052520751953, "saved_to": "positive/realtime_20260424_150009.wav"}
+{"ts": 1777014031.9527822, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_150031.wav"}
+{"ts": 1777014036.47915, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_150036.wav"}
+{"ts": 1777014102.9902399, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_150142.wav"}
+{"ts": 1777014134.1724718, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_150214.wav"}
+{"ts": 1777017612.7247152, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_160012.wav"}
+{"ts": 1777017615.2801566, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_160015.wav"}
+{"ts": 1777017625.4737558, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_160025.wav"}
+{"ts": 1777017649.0331793, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_160049.wav"}
+{"ts": 1777017658.231154, "label": "should_wake", "fired": true, "cls": "TP", "since_wake_s": 1.672802448272705, "saved_to": "positive/realtime_20260424_160058.wav"}
+{"ts": 1777017662.8448648, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_160102.wav"}
+{"ts": 1777017668.5037794, "label": "explicit_false_wake", "fired": true, "cls": "FP", "since_wake_s": null, "saved_to": "negative_fp/fp_realtime_20260424_160108.wav"}

@@ -1,12 +1,8 @@
-openwakeword==0.6.0
-sounddevice==0.4.7
 numpy<2.0
 scipy
-PyYAML
+sounddevice==0.4.7
 onnxruntime==1.17.3
-vosk==0.3.45
-edge-tts==6.1.12
-requests
-pygame==2.6.1
+openwakeword==0.6.0
 opencv-python==4.10.0.84
+mediapipe==0.10.14
 Pillow

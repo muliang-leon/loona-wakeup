@@ -1,16 +1,15 @@
-"""Loona 语音交互 v2 核心包。
+"""Loona 多模态唤醒（极简版）。
 
-模块组织：
-- audio_stream: 持续麦克风采集 + 环形缓冲（不再"唤醒后再开监听"）
-- vad: Silero VAD 帧级语音活动检测
-- kws: openWakeWord 快捷唤醒词通道
-- intent: 多模态意图融合器（VAD + KWS + 注意力）
-- asr: 流式 Vosk ASR（增量+最终结果）
-- endpoint: 双层判停（短/长静音 + 句末完整度）
-- tts: 句级流式可打断 TTS 播放器
-- llm: LLM 客户端（Pollinations 兜底 / 可换 OpenAI 兼容）
-- state_machine: 6 状态会话状态机（IDLE/LISTEN/CAPTURE/THINK/SPEAK/异常）
-- events: 事件总线类型定义
+只有一件事：在『摄像头里能看到本人』+『嘴在动』+『有人声』三者**同步**成立时，
+触发一次唤醒事件。不做 ASR、不做 LLM、不做 TTS。
+
+模块：
+- audio_stream: 持续麦克风采集 + 帧队列
+- vad:          Silero VAD 帧级语音活动检测
+- camera:       摄像头追踪（人脸 + 嘴部运动）
+- wake:         多模态同步唤醒门
+- recorder:     正/负样例录制（音频 + 信号 JSONL）
+- events:       事件总线
 """
 
 SAMPLE_RATE = 16000
